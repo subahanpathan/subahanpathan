@@ -545,7 +545,7 @@ _Automatically refreshed from GitHub repository activity._
 |---|---|---:|---:|
 | [quote-scraper](https://github.com/subahanpathan/quote-scraper) | A beautiful desktop quote scraping app | 0 | 1y ago |
 | [One-For-All](https://github.com/subahanpathan/One-For-All) | No repository description provided. | 1 | 9mo ago |
-| [Hire](https://github.com/subahanpathan/Hire) | No repository description provided. | 0 | 3d ago |
+| [Hire](https://github.com/subahanpathan/Hire) | No repository description provided. | 0 | 4d ago |
 | [ARGUS](https://github.com/subahanpathan/ARGUS) | No repository description provided. | 0 | 2mo ago |
 | [Leetcode](https://github.com/subahanpathan/Leetcode) | No repository description provided. | 0 | 2mo ago |
 | [Portfolio](https://github.com/subahanpathan/Portfolio) | No repository description provided. | 0 | 3mo ago |
